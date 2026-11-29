@@ -151,34 +151,34 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 270.3 kB Used in GitHub's Storage 
+> 📦 271.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,962 Contributions in the Year 2026
+> 🏆 1,981 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 22 Public Repositories 
+> 📜 23 Public Repositories 
  > 
-> 🔑 13 Private Repositories 
+> 🔑 12 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1274 commits        █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
-🌆 Daytime                2552 commits        █████████░░░░░░░░░░░░░░░░   37.00 % 
-🌃 Evening                2631 commits        ██████████░░░░░░░░░░░░░░░   38.14 % 
-🌙 Night                  441 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
+🌞 Morning                1145 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+🌆 Daytime                2473 commits        █████████░░░░░░░░░░░░░░░░   37.95 % 
+🌃 Evening                2470 commits        █████████░░░░░░░░░░░░░░░░   37.90 % 
+🌙 Night                  429 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   834 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
-Tuesday                  1100 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.95 % 
-Wednesday                785 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
-Thursday                 1129 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
-Friday                   582 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
-Saturday                 1459 commits        █████░░░░░░░░░░░░░░░░░░░░   21.15 % 
-Sunday                   1009 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+Monday                   794 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+Tuesday                  1047 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
+Wednesday                754 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
+Thursday                 1002 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
+Friday                   562 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+Saturday                 1395 commits        █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
+Sunday                   963 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
 ```
 
 
@@ -188,50 +188,50 @@ Sunday                   1009 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    2 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   32.56 % 
-Markdown                 2 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   22.83 % 
-Rust                     1 hr 16 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
-Python                   43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
-PHP                      38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
+Other                    4 hrs 22 mins       █████████░░░░░░░░░░░░░░░░   35.48 % 
+Markdown                 2 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.97 % 
+Rust                     1 hr 37 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+HTML                     58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
+Python                   43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
 
 🔥 Editors: 
-Codex Vscode             6 hrs 47 mins       ███████████████████░░░░░░   75.08 % 
-Antigravity Desktop      2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   23.18 % 
-VS Code                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
+Codex Vscode             8 hrs 39 mins       ██████████████████░░░░░░░   70.14 % 
+Antigravity Desktop      3 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   27.07 % 
+VS Code                  20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
 
 🐱‍💻 Projects: 
-rdocker                  2 hrs 59 mins       ████████░░░░░░░░░░░░░░░░░   32.99 % 
-zotek8-website           1 hr 54 mins        █████░░░░░░░░░░░░░░░░░░░░   21.11 % 
-Unknown Project          1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-tuna-computer-vision     1 hr 17 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
-dev-core-erp             51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
+rdocker                  3 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   31.69 % 
+zotek8-website           1 hr 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
+finwise                  1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
+Unknown Project          1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
+tuna-computer-vision     1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
 
 💻 Operating System: 
-Windows                  9 hrs 3 mins        █████████████████████████   100.00 % 
+Windows                  12 hrs 20 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 57 mins (99.03%)
+⏱ AI Coding Time: 12 hrs 2 mins (97.59%)
 
-✍️ 7,695 lines written by AI, 1 lines written by hand (99.99% AI-written)
+✍️ 12,597 lines written by AI, 1 lines written by hand (99.99% AI-written)
 
-🔤 3,237,587 Input Tokens, 521,320 Output Tokens
+🔤 5,965,385 Input Tokens, 878,539 Output Tokens
 
-💵 $46.62 Estimated AI Cost This Week
+💵 $66.36 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 94 AI Prompts
+🧠 37 AI Sessions, 129 AI Prompts
 
-GPT                      7,744 lines         █████████████████████████   100.00 % 
+GPT                      12,763 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.99% of written lines came from AI
-📝 Concise Prompter — average 479 characters per prompt
+📝 Concise Prompter — average 476 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.01% of changed lines were hand-edited
+🚀 High AI Trust — 0.27% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -247,5 +247,5 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 06:29:15 UTC
+ Last Updated on 29/11/2026 05:48:32 UTC
 <!--END_SECTION:waka-->
