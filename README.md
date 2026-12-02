@@ -147,13 +147,13 @@
 <h1 align="center">WAKATIME STATS</h1>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-364%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-364%20hrs%2034%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 271.6 kB Used in GitHub's Storage 
+> 📦 271.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,985 Contributions in the Year 2026
+> 🏆 2,007 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -164,21 +164,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1148 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
-🌆 Daytime                2473 commits        █████████░░░░░░░░░░░░░░░░   37.93 % 
-🌃 Evening                2470 commits        █████████░░░░░░░░░░░░░░░░   37.88 % 
-🌙 Night                  429 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
+🌞 Morning                1149 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+🌆 Daytime                2473 commits        █████████░░░░░░░░░░░░░░░░   37.82 % 
+🌃 Evening                2486 commits        ██████████░░░░░░░░░░░░░░░   38.02 % 
+🌙 Night                  431 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   794 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
-Tuesday                  1048 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-Wednesday                754 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-Thursday                 1002 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
-Friday                   562 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
-Saturday                 1395 commits        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
-Sunday                   965 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+Monday                   794 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
+Tuesday                  1064 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
+Wednesday                757 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+Thursday                 1002 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
+Friday                   562 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
+Saturday                 1395 commits        █████░░░░░░░░░░░░░░░░░░░░   21.33 % 
+Sunday                   965 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
 ```
 
 
@@ -188,50 +188,50 @@ Sunday                   965 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    5 hrs 12 mins       ███████████░░░░░░░░░░░░░░   42.61 % 
-Markdown                 2 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   20.28 % 
-Rust                     1 hr 37 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
-HTML                     1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
-Python                   43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
+Other                    3 hrs               ███████░░░░░░░░░░░░░░░░░░   27.71 % 
+Markdown                 2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   21.23 % 
+TypeScript               1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Bash                     1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
+Rust                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
 
 🔥 Editors: 
-Codex Vscode             6 hrs 44 mins       ██████████████░░░░░░░░░░░   55.16 % 
-Antigravity Desktop      4 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   40.34 % 
-VS Code                  33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
+Codex Vscode             4 hrs 56 mins       ███████████░░░░░░░░░░░░░░   45.55 % 
+Antigravity Desktop      4 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   37.70 % 
+VS Code                  1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
 
 🐱‍💻 Projects: 
-rdocker                  4 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   33.12 % 
-Unknown Project          2 hrs 51 mins       ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
-finwise                  1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
-tuna-computer-vision     1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
-test                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
+dev-core-erp             3 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   29.35 % 
+rdocker                  2 hrs 53 mins       ███████░░░░░░░░░░░░░░░░░░   26.68 % 
+Unknown Project          1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
+finwise                  1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+test                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
 
 💻 Operating System: 
-Windows                  12 hrs 14 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 49 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 55 mins (97.51%)
+⏱ AI Coding Time: 10 hrs 26 mins (96.37%)
 
-✍️ 12,562 lines written by AI, 245 lines written by hand (98.09% AI-written)
+✍️ 9,038 lines written by AI, 250 lines written by hand (97.31% AI-written)
 
-🔤 5,475,946 Input Tokens, 852,405 Output Tokens
+🔤 5,393,875 Input Tokens, 713,210 Output Tokens
 
-💵 $64.80 Estimated AI Cost This Week
+💵 $56.52 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 127 AI Prompts
+🧠 38 AI Sessions, 137 AI Prompts
 
-GPT                      12,728 lines        █████████████████████████   100.00 % 
+GPT                      9,232 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.09% of written lines came from AI
-📝 Concise Prompter — average 478 characters per prompt
+🤖 AI-Driven — 97.31% of written lines came from AI
+📚 Verbose Prompter — average 1,578 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 2.14% of changed lines were hand-edited
+🚀 High AI Trust — 3.04% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -247,5 +247,5 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 14:30:17 UTC
+ Last Updated on 02/12/2026 20:18:22 UTC
 <!--END_SECTION:waka-->
