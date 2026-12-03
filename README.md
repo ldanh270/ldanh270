@@ -147,7 +147,7 @@
 <h1 align="center">WAKATIME STATS</h1>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-364%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-367%20hrs%2036%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -188,50 +188,50 @@ Sunday                   965 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    3 hrs               ███████░░░░░░░░░░░░░░░░░░   27.71 % 
-Markdown                 2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   21.23 % 
-TypeScript               1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-Bash                     1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
-Rust                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
+Other                    3 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.43 % 
+Markdown                 2 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+Rust                     1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
+HTML                     1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
+TypeScript               1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
 
 🔥 Editors: 
-Codex Vscode             4 hrs 56 mins       ███████████░░░░░░░░░░░░░░   45.55 % 
-Antigravity Desktop      4 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   37.70 % 
-VS Code                  1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
+Codex Vscode             5 hrs 45 mins       ████████████░░░░░░░░░░░░░   46.84 % 
+Antigravity Desktop      4 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   35.41 % 
+VS Code                  2 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
 
 🐱‍💻 Projects: 
-dev-core-erp             3 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   29.35 % 
-rdocker                  2 hrs 53 mins       ███████░░░░░░░░░░░░░░░░░░   26.68 % 
-Unknown Project          1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
-finwise                  1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
-test                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+rdocker                  4 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   33.25 % 
+dev-core-erp             3 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   26.22 % 
+Unknown Project          1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
+finwise                  1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+test                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
 
 💻 Operating System: 
-Windows                  10 hrs 49 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 26 mins (96.37%)
+⏱ AI Coding Time: 11 hrs 53 mins (96.67%)
 
-✍️ 9,038 lines written by AI, 250 lines written by hand (97.31% AI-written)
+✍️ 14,662 lines written by AI, 263 lines written by hand (98.24% AI-written)
 
-🔤 5,393,875 Input Tokens, 713,210 Output Tokens
+🔤 7,200,488 Input Tokens, 1,019,086 Output Tokens
 
-💵 $56.52 Estimated AI Cost This Week
+💵 $54.48 Estimated AI Cost This Week
 
-🧠 38 AI Sessions, 137 AI Prompts
+🧠 50 AI Sessions, 202 AI Prompts
 
-GPT                      9,232 lines         █████████████████████████   100.00 % 
+GPT                      14,974 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.31% of written lines came from AI
-📚 Verbose Prompter — average 1,578 characters per prompt
+🤖 AI-Driven — 98.24% of written lines came from AI
+📚 Verbose Prompter — average 1,812 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 3.04% of changed lines were hand-edited
+🚀 High AI Trust — 1.98% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -247,5 +247,5 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 20:18:22 UTC
+ Last Updated on 03/12/2026 23:57:01 UTC
 <!--END_SECTION:waka-->
