@@ -188,50 +188,50 @@ Sunday                   965 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    3 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.43 % 
-Markdown                 2 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
-Rust                     1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
-HTML                     1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
-TypeScript               1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
+Other                    3 hrs 26 mins       ███████░░░░░░░░░░░░░░░░░░   27.12 % 
+HTML                     3 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
+Markdown                 2 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   19.30 % 
+TypeScript               1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+JSON                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
 
 🔥 Editors: 
-Codex Vscode             5 hrs 45 mins       ████████████░░░░░░░░░░░░░   46.84 % 
-Antigravity Desktop      4 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   35.41 % 
-VS Code                  2 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
+Antigravity Desktop      5 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   41.91 % 
+VS Code                  4 hrs 20 mins       █████████░░░░░░░░░░░░░░░░   34.21 % 
+Codex Vscode             3 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   23.88 % 
 
 🐱‍💻 Projects: 
-rdocker                  4 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   33.25 % 
-dev-core-erp             3 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   26.22 % 
-Unknown Project          1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
-finwise                  1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
-test                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+dev-core-erp             3 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   25.44 % 
+farming                  2 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Unknown Project          1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
+computer-vision          1 hr 35 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
+finwise                  1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
 
 💻 Operating System: 
-Windows                  12 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 53 mins (96.67%)
+⏱ AI Coding Time: 11 hrs 38 mins (91.89%)
 
-✍️ 14,662 lines written by AI, 263 lines written by hand (98.24% AI-written)
+✍️ 7,399 lines written by AI, 1,370 lines written by hand (84.38% AI-written)
 
-🔤 7,200,488 Input Tokens, 1,019,086 Output Tokens
+🔤 5,294,853 Input Tokens, 717,567 Output Tokens
 
-💵 $54.48 Estimated AI Cost This Week
+💵 $34.91 Estimated AI Cost This Week
 
-🧠 50 AI Sessions, 202 AI Prompts
+🧠 42 AI Sessions, 221 AI Prompts
 
-GPT                      14,974 lines        █████████████████████████   100.00 % 
+GPT                      7,655 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.24% of written lines came from AI
-📚 Verbose Prompter — average 1,812 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 1.98% of changed lines were hand-edited
+🤖 AI-Driven — 84.38% of written lines came from AI
+📚 Verbose Prompter — average 1,738 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 19.97% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -247,5 +247,5 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 13:06:55 UTC
+ Last Updated on 05/12/2026 06:13:30 UTC
 <!--END_SECTION:waka-->
