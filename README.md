@@ -188,45 +188,46 @@ Sunday                   965 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    58 mins             ██████████░░░░░░░░░░░░░░░   41.85 % 
-Markdown                 31 mins             ██████░░░░░░░░░░░░░░░░░░░   22.18 % 
-XML                      22 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
-Python                   20 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
-Text                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Markdown                 1 hr 15 mins        ███████░░░░░░░░░░░░░░░░░░   28.90 % 
+Other                    1 hr 15 mins        ███████░░░░░░░░░░░░░░░░░░   28.74 % 
+JSON                     54 mins             █████░░░░░░░░░░░░░░░░░░░░   20.60 % 
+XML                      22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
+Python                   20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
 
 🔥 Editors: 
-Antigravity Desktop      1 hr 16 mins        ██████████████░░░░░░░░░░░   54.69 % 
-VS Code                  1 hr 3 mins         ███████████░░░░░░░░░░░░░░   45.31 % 
+Antigravity Desktop      2 hrs 34 mins       ███████████████░░░░░░░░░░   58.73 % 
+VS Code                  1 hr 48 mins        ██████████░░░░░░░░░░░░░░░   41.27 % 
 
 🐱‍💻 Projects: 
-Unknown Project          58 mins             ██████████░░░░░░░░░░░░░░░   41.85 % 
-imou-cam                 42 mins             ████████░░░░░░░░░░░░░░░░░   30.36 % 
-computer-vision          38 mins             ███████░░░░░░░░░░░░░░░░░░   27.79 % 
+dev-core-erp             2 hrs 2 mins        ████████████░░░░░░░░░░░░░   46.67 % 
+Unknown Project          58 mins             ██████░░░░░░░░░░░░░░░░░░░   22.32 % 
+imou-cam                 42 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.19 % 
+computer-vision          38 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.82 % 
 
 💻 Operating System: 
-Windows                  2 hrs 19 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 18 mins (98.78%)
+⏱ AI Coding Time: 4 hrs 19 mins (98.88%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 0 lines written by AI, 38 lines written by hand (0.0% AI-written)
 
-🔤 237,194 Input Tokens, 32,039 Output Tokens
+🔤 355,000 Input Tokens, 40,668 Output Tokens
 
-💵 $0.68 Estimated AI Cost This Week
+💵 $1.16 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 43 AI Prompts
+🧠 16 AI Sessions, 66 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 314 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 228 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -242,5 +243,5 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 11:52:39 UTC
+ Last Updated on 14/12/2026 12:39:00 UTC
 <!--END_SECTION:waka-->
