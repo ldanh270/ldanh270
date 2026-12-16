@@ -147,13 +147,13 @@
 <h1 align="center">WAKATIME STATS</h1>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-377%20hrs%2023%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-383%20hrs%2034%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 273.3 kB Used in GitHub's Storage 
  > 
-> 🏆 2,034 Contributions in the Year 2026
+> 🏆 2,052 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -164,21 +164,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1299 commits        █████░░░░░░░░░░░░░░░░░░░░   18.31 % 
-🌆 Daytime                2652 commits        █████████░░░░░░░░░░░░░░░░   37.38 % 
-🌃 Evening                2698 commits        ██████████░░░░░░░░░░░░░░░   38.03 % 
-🌙 Night                  445 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
+🌞 Morning                1299 commits        █████░░░░░░░░░░░░░░░░░░░░   18.12 % 
+🌆 Daytime                2726 commits        ██████████░░░░░░░░░░░░░░░   38.02 % 
+🌃 Evening                2700 commits        █████████░░░░░░░░░░░░░░░░   37.66 % 
+🌙 Night                  445 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   866 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
-Tuesday                  1185 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.70 % 
-Wednesday                791 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
-Thursday                 1169 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
-Friday                   590 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
-Saturday                 1467 commits        █████░░░░░░░░░░░░░░░░░░░░   20.68 % 
-Sunday                   1026 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
+Monday                   877 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+Tuesday                  1206 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
+Wednesday                803 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Thursday                 1199 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+Friday                   592 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
+Saturday                 1467 commits        █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
+Sunday                   1026 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
 ```
 
 
@@ -188,42 +188,42 @@ Sunday                   1026 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    8 hrs 29 mins       ██████████████████░░░░░░░   70.13 % 
-TypeScript               1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
-JSON                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
-Markdown                 59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-Git                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+Other                    7 hrs 55 mins       ███████████████░░░░░░░░░░   60.76 % 
+TypeScript               2 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   22.04 % 
+JSON                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
+Markdown                 59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
+Git                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
 
 🔥 Editors: 
-Antigravity Desktop      9 hrs 22 mins       ███████████████████░░░░░░   77.51 % 
-VS Code                  2 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   22.49 % 
+Antigravity Desktop      10 hrs 10 mins      ███████████████████░░░░░░   77.95 % 
+VS Code                  2 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   22.05 % 
 
 🐱‍💻 Projects: 
-Unknown Project          7 hrs 21 mins       ███████████████░░░░░░░░░░   60.76 % 
-dev-core-erp             4 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   39.24 % 
+dev-core-erp             7 hrs 16 mins       ██████████████░░░░░░░░░░░   55.76 % 
+Unknown Project          5 hrs 46 mins       ███████████░░░░░░░░░░░░░░   44.24 % 
 
 💻 Operating System: 
-Windows                  12 hrs 6 mins       █████████████████████████   100.00 % 
+Windows                  13 hrs 3 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 4 mins (99.83%)
+⏱ AI Coding Time: 13 hrs 1 min (99.84%)
 
 ✍️ 0 lines written by AI, 38 lines written by hand (0.0% AI-written)
 
-🔤 582,038 Input Tokens, 54,685 Output Tokens
+🔤 542,491 Input Tokens, 66,363 Output Tokens
 
-💵 $2.47 Estimated AI Cost This Week
+💵 $2.54 Estimated AI Cost This Week
 
-🧠 39 AI Sessions, 168 AI Prompts
+🧠 41 AI Sessions, 179 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 204 characters per prompt
+📝 Concise Prompter — average 196 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -241,5 +241,5 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 18:30:59 UTC
+ Last Updated on 16/12/2026 11:08:00 UTC
 <!--END_SECTION:waka-->
