@@ -147,7 +147,7 @@
 <h1 align="center">WAKATIME STATS</h1>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-388%20hrs%2036%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-390%20hrs%2019%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -188,46 +188,44 @@ Sunday                   975 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    6 hrs 40 mins       ███████████░░░░░░░░░░░░░░   45.83 % 
-TypeScript               5 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   38.77 % 
-JSON                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
-Markdown                 59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
-Git                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+Other                    7 hrs 38 mins       ██████████████░░░░░░░░░░░   56.48 % 
+TypeScript               5 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   41.74 % 
+JSON                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
 
 🔥 Editors: 
-Antigravity Desktop      8 hrs 57 mins       ███████████████░░░░░░░░░░   61.45 % 
-VS Code                  5 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   35.88 % 
-Antigravity              23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
+Antigravity Desktop      7 hrs 53 mins       ███████████████░░░░░░░░░░   58.35 % 
+VS Code                  5 hrs 14 mins       ██████████░░░░░░░░░░░░░░░   38.77 % 
+Antigravity              23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
 
 🐱‍💻 Projects: 
-dev-core-erp             13 hrs 43 mins      ████████████████████████░   94.11 % 
-Unknown Project          51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
+dev-core-erp             12 hrs 40 mins      ███████████████████████░░   93.66 % 
+Unknown Project          51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
 
 💻 Operating System: 
-Windows                  14 hrs 34 mins      █████████████████████████   100.00 % 
+Windows                  13 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 32 mins (99.79%)
+⏱ AI Coding Time: 13 hrs 31 mins (99.92%)
 
-✍️ 0 lines written by AI, 38 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 744,606 Input Tokens, 134,428 Output Tokens
+🔤 708,379 Input Tokens, 133,785 Output Tokens
 
-💵 $3.82 Estimated AI Cost This Week
+💵 $3.68 Estimated AI Cost This Week
 
-🧠 63 AI Sessions, 165 AI Prompts
+🧠 61 AI Sessions, 157 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 181 characters per prompt
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 237 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -243,5 +241,5 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 03:49:08 UTC
+ Last Updated on 21/12/2026 04:08:36 UTC
 <!--END_SECTION:waka-->
