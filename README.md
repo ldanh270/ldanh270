@@ -151,9 +151,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 273.9 kB Used in GitHub's Storage 
+> 📦 274.7 kB Used in GitHub's Storage 
  > 
-> 🏆 2,230 Contributions in the Year 2026
+> 🏆 2,237 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -164,21 +164,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1386 commits        █████░░░░░░░░░░░░░░░░░░░░   18.09 % 
-🌆 Daytime                2992 commits        ██████████░░░░░░░░░░░░░░░   39.04 % 
-🌃 Evening                2821 commits        █████████░░░░░░░░░░░░░░░░   36.81 % 
-🌙 Night                  464 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+🌞 Morning                1406 commits        █████░░░░░░░░░░░░░░░░░░░░   18.24 % 
+🌆 Daytime                3002 commits        ██████████░░░░░░░░░░░░░░░   38.95 % 
+🌃 Evening                2833 commits        █████████░░░░░░░░░░░░░░░░   36.75 % 
+🌙 Night                  467 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   944 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
-Tuesday                  1333 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.40 % 
-Wednesday                868 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
-Thursday                 1325 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-Friday                   630 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Saturday                 1521 commits        █████░░░░░░░░░░░░░░░░░░░░   19.85 % 
-Sunday                   1042 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
+Monday                   946 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
+Tuesday                  1337 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
+Wednesday                896 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Thursday                 1336 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
+Friday                   630 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
+Saturday                 1521 commits        █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
+Sunday                   1042 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
 ```
 
 
@@ -188,21 +188,18 @@ Sunday                   1042 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Markdown                 5 mins              █████████░░░░░░░░░░░░░░░░   36.22 % 
-Python                   5 mins              ████████░░░░░░░░░░░░░░░░░   33.84 % 
-Git Config               4 mins              ███████░░░░░░░░░░░░░░░░░░   27.92 % 
-XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Markdown                 0 secs              ████████████████████████░   94.46 % 
+XML                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
 
 🔥 Editors: 
-VS Code                  15 mins             █████████████████████████   100.00 % 
+VS Code                  0 secs              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-money-tracker-cv         15 mins             ████████████████████████░   97.14 % 
-dev-core-erp             0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+dev-core-erp             0 secs              ████████████████████████░   94.46 % 
+money-tracker-cv         0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
 
 💻 Operating System: 
-Windows                  15 mins             █████████████████████████   100.00 % 
+Windows                  0 secs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -214,15 +211,15 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               20 repos            ██████████░░░░░░░░░░░░░░░   41.67 % 
-JavaScript               10 repos            █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
-Python                   6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+TypeScript               20 repos            ██████████░░░░░░░░░░░░░░░   40.82 % 
+JavaScript               10 repos            █████░░░░░░░░░░░░░░░░░░░░   20.41 % 
+Python                   7 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 ```
 
 
 
 
- Last Updated on 30/12/2026 05:06:26 UTC
+ Last Updated on 31/12/2026 05:11:01 UTC
 <!--END_SECTION:waka-->
