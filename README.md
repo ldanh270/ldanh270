@@ -151,9 +151,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 275.4 kB Used in GitHub's Storage 
+> 📦 275.9 kB Used in GitHub's Storage 
  > 
-> 🏆 7 Contributions in the Year 2027
+> 🏆 33 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -164,21 +164,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1406 commits        █████░░░░░░░░░░░░░░░░░░░░   18.20 % 
-🌆 Daytime                3002 commits        ██████████░░░░░░░░░░░░░░░   38.86 % 
-🌃 Evening                2844 commits        █████████░░░░░░░░░░░░░░░░   36.81 % 
-🌙 Night                  474 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+🌞 Morning                1408 commits        █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
+🌆 Daytime                3008 commits        ██████████░░░░░░░░░░░░░░░   38.80 % 
+🌃 Evening                2857 commits        █████████░░░░░░░░░░░░░░░░   36.86 % 
+🌙 Night                  479 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   946 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
-Tuesday                  1337 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
-Wednesday                896 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
-Thursday                 1347 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
-Friday                   637 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
-Saturday                 1521 commits        █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
-Sunday                   1042 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+Monday                   946 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+Tuesday                  1337 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+Wednesday                896 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Thursday                 1347 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
+Friday                   658 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
+Saturday                 1526 commits        █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
+Sunday                   1042 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
 ```
 
 
@@ -188,21 +188,21 @@ Sunday                   1042 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-TSConfig                 1 min               ████████████░░░░░░░░░░░░░   49.01 % 
-Markdown                 1 min               ██████████░░░░░░░░░░░░░░░   41.33 % 
-HTML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
-Git Config               0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
-Git                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+Bash                     19 mins             ███████████████░░░░░░░░░░   60.73 % 
+Git Config               3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
+Other                    3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
+JSON                     1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.10 % 
+TSConfig                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
 
 🔥 Editors: 
-VS Code                  2 mins              █████████████████████████   100.00 % 
+VS Code                  31 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-repp                     2 mins              ████████████████████░░░░░   78.14 % 
-dev-core-erp             0 secs              █████░░░░░░░░░░░░░░░░░░░░   21.86 % 
+repp                     31 mins             ████████████████████████░   97.78 % 
+dev-core-erp             0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
 
 💻 Operating System: 
-Windows                  2 mins              █████████████████████████   100.00 % 
+Windows                  31 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -224,5 +224,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027 05:35:10 UTC
+ Last Updated on 02/01/2027 05:01:27 UTC
 <!--END_SECTION:waka-->
